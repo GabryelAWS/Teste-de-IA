@@ -1,0 +1,35 @@
+{
+  "voice_profiles": [
+    {
+      "name": "voz_rapida",
+      "rate": 180,
+      "volume": 0.9,
+      "pitch": 110
+    },
+    {
+      "name": "voz_calma", 
+      "rate": 140,
+      "volume": 0.8,
+      "pitch": 90
+    },
+    {
+      "name": "voz_neutra",
+      "rate": 160,
+      "volume": 1.0,
+      "pitch": 100
+    },
+    {
+      "name": "voz_entusiasta",
+      "rate": 170,
+      "volume": 0.95,
+      "pitch": 120
+    }
+  ],
+  "language_settings": {
+    "pt": {"rate": 155, "pitch": 100},
+    "en": {"rate": 165, "pitch": 110},
+    "es": {"rate": 160, "pitch": 105}
+  },
+  "auto_rotate": true,
+  "rotation_interval": 300
+}
